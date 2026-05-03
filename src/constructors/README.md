@@ -5,7 +5,8 @@ This repository contains my hands-on practice of core Java concepts.
 ## Concepts Covered
 - Constructor Overloading
 - this keyword
-- Basic OOP concepts
+- super keyword
+- Basic OOP concepts (Inheritance, Encapsulation, Polymorphism)
 
 ## Mini Programs
 - Student Fee System
